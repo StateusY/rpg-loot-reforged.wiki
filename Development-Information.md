@@ -12,7 +12,7 @@
 * Use a double hash for sections and to describe larger areas of code.
 * Inside a comment:
   * Always use a space between the hash(es) and the comment
-  * Use angled brackets referencing other files
   * Use parentheses for placeholders and things not yet implemented or known
+  * Use angled brackets when referencing for other files
   * Use square brackets when referencing scoreboard names
   * Use curly brackets when referencing macro names
