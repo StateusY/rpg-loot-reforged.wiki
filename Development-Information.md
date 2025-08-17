@@ -10,6 +10,7 @@
 
 * Use a single hash for simple comments relating to the line or few lines below.
 * Use a double hash for sections and to describe larger areas of code.
+* Use a triple hash if the comment needs to span more than 2 or 3 lines.
 * Inside a comment:
   * Always use a space between the hash(es) and the comment
   * Use parentheses for placeholders and things not yet implemented or known
