@@ -7,3 +7,12 @@
 * legendary -> mythic 200-500%?
 
 # Comments
+
+* Use a single hash for simple comments relating to the line or few lines below.
+* Use a double hash for sections and to describe larger areas of code.
+* Inside a comment:
+  * Always use a space between the hash(es) and the comment
+  * Use angled brackets referencing other files
+  * Use parentheses for placeholders and things not yet implemented or known
+  * Use square brackets when referencing scoreboard names
+  * Use curly brackets when referencing macro names
