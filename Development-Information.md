@@ -2,6 +2,8 @@
 
 Per layer: 2,4,7,12
 
+Wooden, Stone, Copper, Iron, Silver, Diamond, Titanium, Cobalt, Magnite, Netherite, Mythril, Celestium, Eternium
+
 * common -> uncommon 25%
 * uncommon -> rare 25%
 * rare -> epic 50% 
