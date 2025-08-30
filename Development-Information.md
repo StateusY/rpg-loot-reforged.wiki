@@ -1,8 +1,21 @@
-# Tiers
+# Materials
 
-Per layer: 2,4,7,12
+Per layer: 2,4,8
 
-Wooden, Stone, Copper, Iron, Silver, Diamond, Titanium, Cobalt, Magnite, Netherite, Mythril, Celestium, Eternium
+* wood 4
+* stone 6
+* copper 8
+* iron 10
+* silver 14
+* diamond 18
+* titanium 22
+* cobalt 30
+* magnite 38
+* netherite 46
+* mythril 54
+* celestium/eternium 64ish
+
+# Rarities 
 
 * common -> uncommon 25%
 * uncommon -> rare 25%
