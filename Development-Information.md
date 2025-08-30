@@ -1,5 +1,7 @@
 # Tiers
 
+Per layer: 2,4,7,12
+
 * common -> uncommon 25%
 * uncommon -> rare 25%
 * rare -> epic 50% 
