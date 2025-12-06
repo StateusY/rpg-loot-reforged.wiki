@@ -33,7 +33,7 @@
 * Precise: Uncommon(+ 10% velocity and crit chance)
 * Keen: Uncommon(+10% crit chance and crit damage)
 ***
-* Anvilish: Rare(Drops an anvil on the hit entity) ❌
+* Anvilish: Rare(Drops an anvil on the hit entity) ✅
 * Split Shot: Rare(-40% ranged damage, +1 projectile) ❌
 ***
 * Transmogratory: Epic(When shot, randomly upgrades the projectile with a material) ❌
