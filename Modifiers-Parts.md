@@ -11,6 +11,7 @@
 
 # Bows
 
+* Anvilish: Rare(Drops an anvil on the hit entity)
 * Warping: Epic(Swaps place with hit entity or teleports to where arrow lands)
 
 # Tools
