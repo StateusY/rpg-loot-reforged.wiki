@@ -6,8 +6,6 @@
 * Lucky: rare(+25 luck) ❌
 * Glimmering: epic/legendary(+50 luck) ❌
 
-***
-
 # Swords
 * Sharp: Common(+5% physical damage)
 * Balanced: Common(+5% attack speed)
