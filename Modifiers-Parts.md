@@ -1,0 +1,8 @@
+# Swords
+
+# Bows
+
+# Tools
+
+# Armor
+
