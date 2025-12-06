@@ -19,7 +19,7 @@
 * Blunt: Rare(Has a chance to stun on hit) ✅
 * Vigorous: Rare(+10% damage) ❌
 ***
-* Venomous:  
+* Venomous: Epic(Poisons on hit)
 ***
 * Cleaving: Legendary(Hits nearby mobs for 10% damage) ✅
 * Infernal: Legendary(Has a 15% chance for a mob to explode in fire) ✅
