@@ -2,22 +2,24 @@
 
 # Global parts
 
-* Charmed: uncommon(+10 luck) ❌
-* Lucky: rare(+25 luck +10% chance to crit) ❌
-* Glimmering: epic/legendary(+50 luck) ❌
+* Charmed: uncommon(+10 luck) ✅
+* Lucky: rare(+25 luck +10% crit chance) ✅
+* Glimmering: epic/legendary(+50 luck) ✅
 
 # Swords
-* Sharp: Common(+5% physical damage) ❌
-* Balanced: Common(+5% attack speed) ❌
-* Steady: Common(+5% crit chance) ❌
+* Sharp: Common(+5% physical damage) ✅
+* Balanced: Common(+5% attack speed) ✅
+* Steady: Common(+5% crit chance) ✅
 ***
-* Heavy: Uncommon(+15% physical damage -10% attack speed) ❌
-* Swift: Uncommon(+10% attack speed) ❌
-* Keen: Uncommon(+10% crit chance and crit damage) ❌
-* Lengthy: Uncommon(+1 entity reach) ❌
+* Heavy: Uncommon(+15% physical damage -10% attack speed) ✅
+* Swift: Uncommon(+10% attack speed) ✅
+* Keen: Uncommon(+10% crit chance and crit damage) ✅
+* Lengthy: Uncommon(+1 entity reach) ✅
 ***
 * Blunt: Rare(Has a chance to stun on hit) ✅
-* Vigorous: Rare(+10% physical damage) ❌
+* Vigorous: Rare(+10% damage) ❌
+***
+* Venomous:  
 ***
 * Cleaving: Legendary(Hits nearby mobs for 10% damage) ✅
 * Infernal: Legendary(Has a 15% chance for a mob to explode in fire) ✅
