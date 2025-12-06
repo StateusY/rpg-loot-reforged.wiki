@@ -35,7 +35,7 @@
 * Split Shot: Rare(-40% ranged damage, +1 projectile) ❌
 ***
 * Transmogratory: Epic(When shot, randomly upgrades the projectile with a material) ❌
-* Warping: Epic(Swaps place with hit entity or teleports to where arrow lands) ❌
+* Warping: Epic(Swaps place with hit entity and deal extra magic damage) ❌
 ***
 * Perfected: Mythic(+15% Damage, Draw speed, Velocity, +50 luck) ❌
 
