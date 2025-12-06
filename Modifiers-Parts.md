@@ -10,9 +10,10 @@
 * Vampiric: Legendary(Spawns healing orbs)
 
 # Bows
-
 * Anvilish: Rare(Drops an anvil on the hit entity)
+* Transmogratory: Epic(When shot, randomly upgrades the projectile with a material)
 * Warping: Epic(Swaps place with hit entity or teleports to where arrow lands)
+
 
 # Tools
 
