@@ -3,7 +3,7 @@
 # Global parts
 
 * Charmed: uncommon(+10 luck) ❌
-* Lucky: rare(+25 luck) ❌
+* Lucky: rare(+25 luck +10% chance to crit) ❌
 * Glimmering: epic/legendary(+50 luck) ❌
 
 # Swords
