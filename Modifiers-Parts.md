@@ -27,29 +27,29 @@
  
 # Bows
 * Rapid: Common(10% draw speed) ❌
-
+***
 * Precise: Uncommon(+ 10% velocity and crit chance)
 * Keen: Uncommon(+10% crit chance and crit damage)
-
+***
 * Anvilish: Rare(Drops an anvil on the hit entity) ❌
 * Split Shot: Rare(-40% ranged damage, +1 projectile) ❌
-
+***
 * Transmogratory: Epic(When shot, randomly upgrades the projectile with a material) ❌
 * Warping: Epic(Swaps place with hit entity or teleports to where arrow lands) ❌
-
+***
 * Perfected: Mythic(+15% Damage, Draw speed, Velocity, +50 luck) ❌
 
 # Tools
 
 # Armor
 * Durable: Common(5% armor boost) ❌
-
+***
 * Healthy: Uncommon(5% health boost) ❌
 * Fleeting: Uncommon(7.5% movement speed boost) ❌
-
+***
 * Quickened: Epic(15% movement speed boost) ❌
 * Vengeful: Epic(Taking damage boosts your damage for a small time) ❌
-
+***
 * Graced: Legendary(Grants a regenerating absorption shield) ❌
-
+***
 * Perfected: Mythic(+10% Armor, Health, Movement speed, +50 luck) ❌
