@@ -11,6 +11,8 @@
 
 # Bows
 
+* Warping: Epic(Swaps place with hit entity or teleports to where arrow lands)
+
 # Tools
 
 # Armor
