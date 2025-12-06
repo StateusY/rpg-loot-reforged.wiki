@@ -19,6 +19,7 @@
 
 # Armor
 * Durable: Common(5% armor boost)
+* Healthy: Uncommon(5% health boost)
 * Fleeting: Uncommon(7.5% movement speed boost)
 * Quickened: Epic(15% movement speed boost)
 * Vengeful: Epic(Taking damage boosts your damage for a small time) 
