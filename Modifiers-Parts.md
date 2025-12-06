@@ -6,24 +6,25 @@
 * Lucky: rare(+25 luck) ❌
 * Glimmering: epic/legendary(+50 luck) ❌
 
+***
 
 # Swords
 * Sharp: Common(+5% physical damage)
 * Balanced: Common(+5% attack speed)
 * Steady: Common(+5% crit chance)
-
+***
 * Heavy: Uncommon(+15% physical damage -10% attack speed)
 * Swift: Uncommon(+10% attack speed)
 * Keen: Uncommon(+10% crit chance and crit damage)
 * Lengthy: Uncommon(+1 entity reach)
-
+***
 * Blunt: Rare(Has a chance to stun on hit) ✅
 * Vigorous: Rare(+10% physical damage)
-
+***
 * Cleaving: Legendary(Hits nearby mobs for 10% damage) ✅
 * Infernal: Legendary(Has a 15% chance for a mob to explode in fire) ✅
 * Vampiric: Legendary(Spawns healing orbs) ✅
-
+***
 * Perfected: Mythic(+15% Damage, Attack speed, Crit chance, +50 luck) ❌
  
 # Bows
