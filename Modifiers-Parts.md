@@ -49,7 +49,7 @@
 * Healthy: Uncommon(5% health boost) ❌
 * Fleeting: Uncommon(7.5% movement speed boost) ❌
 ***
-* Quickened: Epic(15% movement speed boost) ❌
+* Quickened: Epic(15% movement speed boost and +0.5 step height) ❌
 * Vengeful: Epic(Taking damage boosts your damage for a small time) ❌
 ***
 * Graced: Legendary(Grants a regenerating absorption shield) ❌
