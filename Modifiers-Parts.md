@@ -19,7 +19,7 @@
 * Blunt: Rare(Has a chance to stun on hit) ✅
 * Vigorous: Rare(+10% damage) ✅
 ***
-* Venomous: Epic(Poisons on hit) ❌
+* Venomous: Epic(Poisons on hit) ✅
 ***
 * Cleaving: Legendary(Hits nearby mobs for 10% damage) ✅
 * Infernal: Legendary(Has a 15% chance for a mob to explode in fire) ✅
@@ -37,7 +37,7 @@
 * Split Shot: Rare(-40% ranged damage, +1 projectile) ❌
 ***
 * Transmogratory: Epic(When shot, randomly upgrades the projectile with a material) ❌
-* Warping: Epic(Swaps place with hit entity and deal extra magic damage) ❌
+* Warping: Epic(Swaps place with hit entity and deal extra magic damage) ✅
 ***
 * Perfected: Mythic(+15% Damage, Draw speed, Velocity, +50 luck) ❌
 
