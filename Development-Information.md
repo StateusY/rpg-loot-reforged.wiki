@@ -34,3 +34,40 @@ Per layer: 2,4,8
   * Use angled brackets when referencing for other files
   * Use square brackets when referencing scoreboard names
   * Use curly brackets when referencing macro names
+
+# Attributes
+
+* max_hp
+* armor
+* pen (penetration)
+* velocity
+* accuracy
+* draw_speed
+* dmg_mult
+* crit_chance
+* crit_damage
+* over_crit
+* dodge
+* vamp
+* regen_amount
+* regen_delay
+* iframes
+
+# damages
+
+* fall
+* suffocate
+* fire
+* cold
+* physical
+* ranged
+* magic
+* wither
+* sonic
+
+# listened events
+
+* hit (detect if wielder hits something)
+* hurt (detect if wielder is hurt)
+* bow_hit (detect if wielder hits something with a bow)
+* bow_impact (detect if wielder's arrow lands)
