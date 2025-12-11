@@ -21,7 +21,7 @@
 ***
 * Venomous: Epic(Applies venom on hit dealing a %of their max hp a second scaling with physical damage) ✅ *Maybe nerf to deal up to a max of 1-2x the weapons damage*
 ***
-* Cleaving: Legendary(Hits nearby mobs for 10% damage) ✅
+* Cleaving: Legendary(Hits a max of 10 nearby mobs for 10% damage) ✅
 * Infernal: Legendary(Has a 15% chance for a mob to explode in fire) ✅
 * Vampiric: Legendary(Spawns healing orbs) ✅
 ***
